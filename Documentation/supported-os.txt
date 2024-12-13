@@ -1,0 +1,16 @@
+Flatcar Container Linux by Kinvolk
+Debian Bookworm, Bullseye
+Ubuntu 20.04, 22.04, 24.04
+CentOS/RHEL 8, 9
+Fedora 39, 40
+Fedora CoreOS (see fcos Note)
+openSUSE Leap 15.x/Tumbleweed
+Oracle Linux 8, 9
+Alma Linux 8, 9
+Rocky Linux 8, 9
+Kylin Linux Advanced Server V10 (experimental: see kylin linux notes)
+Amazon Linux 2 (experimental: see amazon linux notes)
+UOS Linux (experimental: see uos linux notes)
+openEuler (experimental: see openEuler notes)
+Note: Upstart/SysV init based OS types are not supported.
+
