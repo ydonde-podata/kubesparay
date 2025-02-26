@@ -1,0 +1,22 @@
+1: Clone Kubespray from GitHub:
+    git clone -b release-2.27 https://github.com/kubernetes-sigs/kubespray.git
+
+2: Switch to cloned Kubespray Directory:
+    cd kubespray
+
+3: Copy example inventory to a new directory:
+    cp -rfp inventory/sample inventory/mycluster
+
+4: Adjust your sample inventory file with the real data:
+    vim inventory/mycluster/inventory.ini
+
+5: Install Ansible virtual environment:
+    VENVDIR=kubespray-venv
+    KUBESPRAYDIR=kubespray
+    python3 -m venv $VENVDIR
+    source $VENVDIR/bin/activate
+    cd $KUBESPRAYDIR
+    pip install -U -r requirements.txt
+
+6: Run Ansible playbook to create a cluster (run as soot user
+    ansible-playbook  -i inventory/mycluster/inventory.ini cluster.yml -k -K
